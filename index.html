@@ -11,6 +11,7 @@
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
   <div class="noise" aria-hidden="true"></div>
 
   <header class="site-header">
@@ -20,7 +21,7 @@
     </a>
 
     <nav class="main-nav" aria-label="Main navigation">
-      <a class="active" href="#writeups">Writeups</a>
+      <a class="active" href="#writeups" aria-current="page">Writeups</a>
       <a href="#about">About</a>
       <a href="#archive">Archive</a>
     </nav>
@@ -31,7 +32,7 @@
     </a>
   </header>
 
-  <main>
+  <main id="main-content" tabindex="-1">
     <section class="hero" aria-labelledby="hero-title">
       <div class="hero-copy">
         <p class="eyebrow"><span>01</span> Security research journal</p>
